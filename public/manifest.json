@@ -1,0 +1,18 @@
+{
+  "name": "COGNIFY — Student Productivity & Wellbeing",
+  "short_name": "COGNIFY",
+  "description": "Think Smarter. Study Better. Live Balanced. AI-powered student study planner, focus timer, and wellbeing companion.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#6D28D9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
